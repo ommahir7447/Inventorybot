@@ -1,0 +1,50 @@
+{"id": 1, "lang": "en", "text": "2 kg atta, 1 amul butter 100g, maggi 4 packet", "not_an_order": false, "items": [{"name": ["atta", "aata"], "qty": 2, "unit": "kg"}, {"name": ["butter"], "qty": 1, "unit": "pcs"}, {"name": ["maggi"], "qty": 4, "unit": "pcs"}]}
+{"id": 2, "lang": "mixed", "text": "2 kilo aata aur दो अंडे", "not_an_order": false, "items": [{"name": ["atta", "aata", "आटा"], "qty": 2, "unit": "kg"}, {"name": ["egg", "anda", "ande", "अंडे", "अंडा"], "qty": 2, "unit": "pcs"}]}
+{"id": 3, "lang": "en", "text": "1 litre oil and 5 kg rice", "not_an_order": false, "items": [{"name": ["oil"], "qty": 1, "unit": "L"}, {"name": ["rice"], "qty": 5, "unit": "kg"}]}
+{"id": 4, "lang": "hinglish", "text": "bhaiya 1 kg cheeni, 500 gm chai patti bhejo", "not_an_order": false, "items": [{"name": ["cheeni", "chini", "sugar"], "qty": 1, "unit": "kg"}, {"name": ["chai", "tea"], "qty": 500, "unit": "g"}]}
+{"id": 5, "lang": "hinglish", "text": "ek dozen ande", "not_an_order": false, "items": [{"name": ["egg", "anda", "ande"], "qty": 1, "unit": "dozen"}]}
+{"id": 6, "lang": "hinglish", "text": "thoda dhaniya aur 2 nimbu", "not_an_order": false, "items": [{"name": ["dhaniya", "dhania", "coriander"], "qty": null, "unit": null}, {"name": ["nimbu", "lemon"], "qty": 2, "unit": "pcs"}]}
+{"id": 7, "lang": "hinglish", "text": "hello bhaiya shop open hai?", "not_an_order": true, "items": []}
+{"id": 8, "lang": "typos", "text": "amul buttr 2, maggie 3 pkt, parleg 5", "not_an_order": false, "items": [{"name": ["butter", "buttr"], "qty": 2, "unit": "pcs"}, {"name": ["maggi"], "qty": 3, "unit": "pcs"}, {"name": ["parle", "parleg"], "qty": 5, "unit": "pcs"}]}
+{"id": 9, "lang": "hindi", "text": "दो किलो आटा, एक किलो चीनी, आधा किलो दाल", "not_an_order": false, "items": [{"name": ["atta", "aata", "आटा"], "qty": 2, "unit": "kg"}, {"name": ["cheeni", "chini", "sugar", "चीनी"], "qty": 1, "unit": "kg"}, {"name": ["dal", "daal", "दाल"], "qty": 0.5, "unit": "kg"}]}
+{"id": 10, "lang": "en", "text": "3 dozen eggs and 2 bread", "not_an_order": false, "items": [{"name": ["egg"], "qty": 3, "unit": "dozen"}, {"name": ["bread"], "qty": 2, "unit": "pcs"}]}
+{"id": 11, "lang": "hinglish", "text": "1 kg toor dal 1 kg moong dal", "not_an_order": false, "items": [{"name": ["toor", "tur", "arhar"], "qty": 1, "unit": "kg"}, {"name": ["moong", "mung"], "qty": 1, "unit": "kg"}]}
+{"id": 12, "lang": "hinglish", "text": "aloo 2 kg pyaz 1 kg tamatar half kg", "not_an_order": false, "items": [{"name": ["aloo", "alu", "potato"], "qty": 2, "unit": "kg"}, {"name": ["pyaz", "pyaaz", "onion"], "qty": 1, "unit": "kg"}, {"name": ["tamatar", "tomato"], "qty": 0.5, "unit": "kg"}]}
+{"id": 13, "lang": "hinglish", "text": "4 packet doodh", "not_an_order": false, "items": [{"name": ["doodh", "dudh", "milk"], "qty": 4, "unit": "pcs"}]}
+{"id": 14, "lang": "en", "text": "1 surf excel 1kg, 2 vim bar, 1 colgate", "not_an_order": false, "items": [{"name": ["surf", "detergent"], "qty": 1, "unit": "pcs"}, {"name": ["vim"], "qty": 2, "unit": "pcs"}, {"name": ["colgate", "toothpaste"], "qty": 1, "unit": "pcs"}]}
+{"id": 15, "lang": "hinglish", "text": "thank you bhaiya 🙏", "not_an_order": true, "items": []}
+{"id": 16, "lang": "hinglish", "text": "200 gm jeera, 100 gm haldi, 250g mirchi powder", "not_an_order": false, "items": [{"name": ["jeera", "jira", "cumin"], "qty": 200, "unit": "g"}, {"name": ["haldi", "turmeric"], "qty": 100, "unit": "g"}, {"name": ["mirchi", "mirch", "chilli", "chili"], "qty": 250, "unit": "g"}]}
+{"id": 17, "lang": "en", "text": "paneer 200g 2 packet", "not_an_order": false, "items": [{"name": ["paneer"], "qty": 2, "unit": "pcs"}]}
+{"id": 18, "lang": "en", "text": "need 5kg basmati rice, deliver after 6pm", "not_an_order": false, "items": [{"name": ["basmati", "rice"], "qty": 5, "unit": "kg"}]}
+{"id": 19, "lang": "en", "text": "amul ghee 1 litre", "not_an_order": false, "items": [{"name": ["ghee", "ghi"], "qty": 1, "unit": "L"}]}
+{"id": 20, "lang": "hinglish", "text": "2 lifebuoy sabun aur 1 shampoo", "not_an_order": false, "items": [{"name": ["lifebuoy", "sabun", "soap"], "qty": 2, "unit": "pcs"}, {"name": ["shampoo"], "qty": 1, "unit": "pcs"}]}
+{"id": 21, "lang": "hindi", "text": "तीन पैकेट मैगी और दो ब्रेड", "not_an_order": false, "items": [{"name": ["maggi", "मैगी"], "qty": 3, "unit": "pcs"}, {"name": ["bread", "ब्रेड"], "qty": 2, "unit": "pcs"}]}
+{"id": 22, "lang": "hinglish", "text": "dedh kilo chawal", "not_an_order": false, "items": [{"name": ["chawal", "chaval", "rice"], "qty": 1.5, "unit": "kg"}]}
+{"id": 23, "lang": "en", "text": "Do you have amul gold milk?", "not_an_order": true, "items": []}
+{"id": 24, "lang": "en", "text": "1kg besan, 1kg suji, half kg maida", "not_an_order": false, "items": [{"name": ["besan", "gram flour"], "qty": 1, "unit": "kg"}, {"name": ["suji", "sooji", "rava", "semolina"], "qty": 1, "unit": "kg"}, {"name": ["maida", "flour"], "qty": 0.5, "unit": "kg"}]}
+{"id": 25, "lang": "hinglish", "text": "kal subah 2 packet milk dena", "not_an_order": false, "items": [{"name": ["milk", "doodh"], "qty": 2, "unit": "pcs"}]}
+{"id": 26, "lang": "hinglish", "text": "adrak 100 gm lehsun 100 gm hari mirch 50 gm", "not_an_order": false, "items": [{"name": ["adrak", "ginger"], "qty": 100, "unit": "g"}, {"name": ["lehsun", "lahsun", "garlic"], "qty": 100, "unit": "g"}, {"name": ["hari mirch", "green chilli", "green chili", "mirch"], "qty": 50, "unit": "g"}]}
+{"id": 27, "lang": "en", "text": "tata salt 2", "not_an_order": false, "items": [{"name": ["salt", "namak"], "qty": 2, "unit": "pcs"}]}
+{"id": 28, "lang": "en", "text": "ketchup 1 bottle", "not_an_order": false, "items": [{"name": ["ketchup", "sauce"], "qty": 1, "unit": "pcs"}]}
+{"id": 29, "lang": "hinglish", "text": "6 ande, 1 double roti, 1 butter", "not_an_order": false, "items": [{"name": ["egg", "anda", "ande"], "qty": 6, "unit": "pcs"}, {"name": ["double roti", "bread", "pav"], "qty": 1, "unit": "pcs"}, {"name": ["butter"], "qty": 1, "unit": "pcs"}]}
+{"id": 30, "lang": "en", "text": "atta 10kg", "not_an_order": false, "items": [{"name": ["atta", "aata"], "qty": 10, "unit": "kg"}]}
+{"id": 31, "lang": "hinglish", "text": "rajma 1/2 kg", "not_an_order": false, "items": [{"name": ["rajma", "kidney"], "qty": 0.5, "unit": "kg"}]}
+{"id": 32, "lang": "hinglish", "text": "kuch biscuit bhi dedo", "not_an_order": false, "items": [{"name": ["biscuit"], "qty": null, "unit": null}]}
+{"id": 33, "lang": "en", "text": "2 good day, 3 parle g", "not_an_order": false, "items": [{"name": ["good day", "goodday"], "qty": 2, "unit": "pcs"}, {"name": ["parle"], "qty": 3, "unit": "pcs"}]}
+{"id": 34, "lang": "typos", "text": "1 kg pyaaz, 2 kg aaloo", "not_an_order": false, "items": [{"name": ["pyaz", "pyaaz", "onion"], "qty": 1, "unit": "kg"}, {"name": ["aloo", "aaloo", "alu", "potato"], "qty": 2, "unit": "kg"}]}
+{"id": 35, "lang": "hinglish", "text": "sarso tel 1 litre", "not_an_order": false, "items": [{"name": ["sarso", "sarson", "mustard"], "qty": 1, "unit": "L"}]}
+{"id": 36, "lang": "hindi", "text": "मुझे 1 किलो चीनी चाहिए", "not_an_order": false, "items": [{"name": ["cheeni", "chini", "sugar", "चीनी"], "qty": 1, "unit": "kg"}]}
+{"id": 37, "lang": "en", "text": "500 g poha and 1 kg chana dal", "not_an_order": false, "items": [{"name": ["poha"], "qty": 500, "unit": "g"}, {"name": ["chana"], "qty": 1, "unit": "kg"}]}
+{"id": 38, "lang": "hinglish", "text": "nescafe 1 chota pack", "not_an_order": false, "items": [{"name": ["nescafe", "coffee"], "qty": 1, "unit": "pcs"}]}
+{"id": 39, "lang": "hinglish", "text": "kya rate hai atta ka?", "not_an_order": true, "items": []}
+{"id": 40, "lang": "hinglish", "text": "2 dahi 400g", "not_an_order": false, "items": [{"name": ["dahi", "curd"], "qty": 2, "unit": "pcs"}]}
+{"id": 41, "lang": "en", "text": "1 tea 250g red label", "not_an_order": false, "items": [{"name": ["tea", "chai", "red label"], "qty": 1, "unit": "pcs"}]}
+{"id": 42, "lang": "en", "text": "milk 2, bread 1, eggs 12", "not_an_order": false, "items": [{"name": ["milk"], "qty": 2, "unit": "pcs"}, {"name": ["bread"], "qty": 1, "unit": "pcs"}, {"name": ["egg"], "qty": 12, "unit": "pcs"}]}
+{"id": 43, "lang": "en", "text": "garam masala 1 packet mdh", "not_an_order": false, "items": [{"name": ["garam masala", "masala"], "qty": 1, "unit": "pcs"}]}
+{"id": 44, "lang": "en", "text": "1.5 kg sugar", "not_an_order": false, "items": [{"name": ["sugar", "cheeni"], "qty": 1.5, "unit": "kg"}]}
+{"id": 45, "lang": "hinglish", "text": "teen kilo aloo aur ek kilo tamatar", "not_an_order": false, "items": [{"name": ["aloo", "alu", "potato"], "qty": 3, "unit": "kg"}, {"name": ["tamatar", "tomato"], "qty": 1, "unit": "kg"}]}
+{"id": 46, "lang": "en", "text": "OK", "not_an_order": true, "items": []}
+{"id": 47, "lang": "en", "text": "2 kg atta\n1 kg dal\n1 oil", "not_an_order": false, "items": [{"name": ["atta", "aata"], "qty": 2, "unit": "kg"}, {"name": ["dal", "daal"], "qty": 1, "unit": "kg"}, {"name": ["oil"], "qty": 1, "unit": "pcs"}]}
+{"id": 48, "lang": "hinglish", "text": "ek packet namak aur do packet maggi", "not_an_order": false, "items": [{"name": ["namak", "salt"], "qty": 1, "unit": "pcs"}, {"name": ["maggi"], "qty": 2, "unit": "pcs"}]}
+{"id": 49, "lang": "hinglish", "text": "250gm haldi powder plus 250gm dhania powder", "not_an_order": false, "items": [{"name": ["haldi", "turmeric"], "qty": 250, "unit": "g"}, {"name": ["dhania", "dhaniya", "coriander"], "qty": 250, "unit": "g"}]}
+{"id": 50, "lang": "hinglish", "text": "1 kabuli chana 1kg aur rajma 500g", "not_an_order": false, "items": [{"name": ["kabuli", "chana", "chole", "chhole"], "qty": 1, "unit": "kg"}, {"name": ["rajma"], "qty": 500, "unit": "g"}]}

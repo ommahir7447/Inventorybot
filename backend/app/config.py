@@ -14,6 +14,10 @@ class Settings(BaseSettings):
 
     owner_wa_phone: str = ""
 
+    anthropic_api_key: str = ""
+    llm_model: str = "claude-opus-5-5"
+    llm_effort: str = "low"
+
     database_url: str = "sqlite:///./kirana.db"
 
 

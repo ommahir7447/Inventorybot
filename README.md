@@ -15,7 +15,7 @@ WhatsApp ──► /webhook (FastAPI) ──► parser (LLM, extract only) ─�
 |---|---|---|
 | 1 | Webhook + echo bot | ✅ code done. Needs a Meta app and ngrok to try on a real phone |
 | 2 | Schema, migrations, seed catalogue, message dedupe | ✅ done (SQLite locally). Swap in a real shop's product list |
-| 3 | LLM extraction + 50-order test set | ⏳ |
+| 3 | LLM extraction + 50-order test set | ✅ code done. Claude accuracy not measured yet (needs an API key) |
 | 4 | Matching, units, bill with buttons | ⏳ |
 | 5 | State machine, stock deduction, low-stock alert | ⏳ |
 | 6 | Owner dashboard (React) | ⏳ |
@@ -48,6 +48,38 @@ Without WhatsApp credentials the bot runs in **dry-run** mode. It logs the reply
 6. Optional: put the App secret (*App settings → Basic*) in `WHATSAPP_APP_SECRET`. The webhook then rejects requests that don't carry Meta's signature.
 
 The temporary token expires after about 24 hours. For anything longer, create a System User token.
+
+## Order parsing (Week 3)
+
+[`app/extraction.py`](backend/app/extraction.py) turns a message into structured items:
+
+```json
+{"items": [{"name": "atta", "qty": 2, "unit": "kg", "brand": null, "size": null},
+           {"name": "butter", "qty": 1, "unit": "pcs", "brand": "amul", "size": "100g"}],
+ "not_an_order": false, "notes": "deliver after 6pm"}
+```
+
+- **Claude** (`claude-opus-5-5` by default, set with `LLM_MODEL`) returns this JSON through structured outputs, so the reply always parses. The schema lives in Pydantic, and the prompt says: no prices, and ask rather than guess when a quantity is vague (`qty: null`).
+- **Rules fallback.** If no `ANTHROPIC_API_KEY` is set, or the LLM call fails, times out or refuses, a regex parser takes over, so the customer still gets a reply.
+- Try it without WhatsApp: `POST /parse {"text": "2 kilo aata aur दो अंडे"}` (or open `/docs`).
+- On WhatsApp the bot now replies "I understood: • atta — 2 kg …". The bill comes in Week 4.
+
+### Test set and accuracy
+
+[`tests/data/orders.jsonl`](backend/tests/data/orders.jsonl) has 50 hand-written orders in English, Hindi, Hinglish and mixed script, with typos, vague quantities and non-orders. Add every real message that breaks the bot.
+
+```powershell
+cd backend
+.\.venv\Scripts\python -m scripts.eval_extraction           # Claude, if a key is set
+.\.venv\Scripts\python -m scripts.eval_extraction --rules   # rules baseline
+```
+
+The script prints item accuracy (correct items ÷ expected items, with 1 kg = 1000 g and 1 dozen = 12 pcs), a breakdown by language, median latency, token use and cost per order.
+
+| Extractor | Item accuracy | Notes |
+|---|---|---|
+| Rules baseline | 90.2% | Optimistic: the same person wrote the rules and the test set. It fails on orders with no separators, like "aloo 2 kg pyaz 1 kg" |
+| Claude | — | Run the script with your key and record the number here |
 
 ## Design rules
 

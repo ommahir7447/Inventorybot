@@ -36,6 +36,7 @@ def client(db_session_factory, sent, monkeypatch):
     settings = get_settings()
     monkeypatch.setattr(settings, "whatsapp_verify_token", "test-token")
     monkeypatch.setattr(settings, "whatsapp_app_secret", "")
+    monkeypatch.setattr(settings, "anthropic_api_key", "")  # rule-based parser, no network
     monkeypatch.setattr(main, "SessionLocal", db_session_factory)
 
     def override_db():

@@ -47,17 +47,36 @@ def test_verify_wrong_token(client):
     assert r.status_code == 403
 
 
-def test_echo_and_log(client, sent, db_session_factory):
+def test_order_is_parsed_and_logged(client, sent, db_session_factory):
     r = client.post("/webhook", json=text_payload("wamid.A", "2 kg atta, maggi 4 packet"))
     assert r.status_code == 200
-    assert sent == [("919800000001", "You said: 2 kg atta, maggi 4 packet")]
+    expected = "I understood:\n• atta — 2 kg\n• maggi — 4 pcs"
+    assert sent == [("919800000001", expected)]
 
     db = db_session_factory()
     rows = db.scalars(select(Message).order_by(Message.id)).all()
     assert [(m.direction, m.body) for m in rows] == [
         (Direction.inbound, "2 kg atta, maggi 4 packet"),
-        (Direction.outbound, "You said: 2 kg atta, maggi 4 packet"),
+        (Direction.outbound, expected),
     ]
+
+
+def test_greeting_gets_help_text(client, sent):
+    client.post("/webhook", json=text_payload("wamid.HI", "hello bhaiya"))
+    assert sent[0][1].startswith("Namaste")
+
+
+def test_vague_quantity_is_asked_not_guessed(client, sent):
+    client.post("/webhook", json=text_payload("wamid.V", "thoda dhaniya"))
+    assert "how much?" in sent[0][1]
+
+
+def test_parse_endpoint(client):
+    r = client.post("/parse", json={"text": "ek dozen ande, deliver after 6pm"})
+    body = r.json()
+    assert body["source"] == "rules"
+    assert body["items"][0]["qty"] == 1 and body["items"][0]["unit"] == "dozen"
+    assert body["notes"] == "deliver after 6pm"
 
 
 def test_duplicate_delivery_is_ignored(client, sent):
