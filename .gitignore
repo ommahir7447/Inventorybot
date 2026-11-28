@@ -1,0 +1,20 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local db
+*.db
+*.sqlite3
+
+# node (dashboard, week 6)
+node_modules/
+dist/
+
+.DS_Store
